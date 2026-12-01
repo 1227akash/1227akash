@@ -152,6 +152,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [cm-helpline-intelligence](https://github.com/1227akash/cm-helpline-intelligence) | Explore this project on GitHub. |
 | [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Explore this project on GitHub. |
 | [Echo-Music](https://github.com/1227akash/Echo-Music) | Explore this project on GitHub. |
 | [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Cinema & Hi-Res Audio Media Player for Android • Liquid Glass OLED • 100% Private |
@@ -159,23 +160,24 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 64.7%
-- **Rust** — 29.8%
+- **Kotlin** — 64.4%
+- **Rust** — 29.7%
 - **Go** — 2.0%
-- **JavaScript** — 0.9%
+- **JavaScript** — 1.3%
 - **GLSL** — 0.8%
 - **C++** — 0.5%
 - **Shell** — 0.4%
 - **Java** — 0.4%
 - **Python** — 0.3%
+- **CSS** — 0.1%
 - **PowerShell** — 0.1%
-- **CSS** — 0.0%
 - **C** — 0.0%
 - **Swift** — 0.0%
 - **HTML** — 0.0%
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
+- **Dockerfile** — 0.0%
 
-📦 **Total Public Projects:** 4
+📦 **Total Public Projects:** 5
 
 <!-- AUTO-UPDATE:END -->
