@@ -160,13 +160,12 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 64.2%
-- **Rust** — 29.6%
+- **Kotlin** — 64.4%
+- **Rust** — 29.7%
 - **Go** — 2.0%
-- **JavaScript** — 1.1%
+- **JavaScript** — 1.3%
 - **GLSL** — 0.8%
 - **C++** — 0.5%
-- **HTML** — 0.5%
 - **Shell** — 0.4%
 - **Java** — 0.4%
 - **Python** — 0.3%
@@ -174,6 +173,7 @@ Automatically updated from my GitHub repositories.
 - **PowerShell** — 0.1%
 - **C** — 0.0%
 - **Swift** — 0.0%
+- **HTML** — 0.0%
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 - **Dockerfile** — 0.0%
