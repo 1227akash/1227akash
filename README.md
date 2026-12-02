@@ -176,7 +176,6 @@ Automatically updated from my GitHub repositories.
 - **HTML** — 0.0%
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
-- **Dockerfile** — 0.0%
 
 📦 **Total Public Projects:** 5
 
