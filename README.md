@@ -152,6 +152,9 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Explore this project on GitHub. |
+| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel-art, WebGL 2.0, and GLSL shader animations collection |
+| [Concat](https://github.com/1227akash/Concat) | Explore this project on GitHub. |
 | [cm-helpline-intelligence](https://github.com/1227akash/cm-helpline-intelligence) | Explore this project on GitHub. |
 | [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Explore this project on GitHub. |
 | [Echo-Music](https://github.com/1227akash/Echo-Music) | Explore this project on GitHub. |
@@ -160,24 +163,29 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 64.4%
-- **Rust** — 29.7%
-- **Go** — 2.0%
-- **JavaScript** — 1.3%
-- **GLSL** — 0.8%
-- **C++** — 0.5%
+- **Kotlin** — 52.0%
+- **Rust** — 38.1%
+- **Slint** — 2.6%
+- **Go** — 1.6%
+- **JavaScript** — 1.1%
+- **TypeScript** — 1.1%
+- **Python** — 0.7%
+- **GLSL** — 0.6%
+- **Inno Setup** — 0.4%
+- **C++** — 0.4%
 - **Shell** — 0.4%
-- **Java** — 0.4%
-- **Python** — 0.3%
+- **WGSL** — 0.3%
+- **Java** — 0.3%
 - **CSS** — 0.1%
 - **PowerShell** — 0.1%
+- **HTML** — 0.0%
+- **PLpgSQL** — 0.0%
 - **C** — 0.0%
 - **Swift** — 0.0%
-- **HTML** — 0.0%
+- **Nix** — 0.0%
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
-- **Dockerfile** — 0.0%
 
-📦 **Total Public Projects:** 5
+📦 **Total Public Projects:** 8
 
 <!-- AUTO-UPDATE:END -->
