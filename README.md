@@ -173,10 +173,10 @@ Automatically updated from my GitHub repositories.
 - **TypeScript** — 1.0%
 - **Python** — 0.6%
 - **GLSL** — 0.6%
+- **HTML** — 0.4%
 - **Inno Setup** — 0.4%
 - **C++** — 0.4%
 - **Shell** — 0.4%
-- **HTML** — 0.4%
 - **WGSL** — 0.3%
 - **Java** — 0.3%
 - **CSS** — 0.2%
