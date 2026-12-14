@@ -1,82 +1,154 @@
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/1227akash/1227akash/main/BANNER.png" alt="Akash Tiwari Banner" width="100%" />
 </div>
 
-<br>
 # Hey, I'm Akash Tiwari 👋
 
-### 🚀 App Developer | Web Developer | Creative Builder
+### App Developer · Web Developer · Creative Builder
 
-<p>
-  Passionate about building modern mobile applications,
-  beautiful websites, and meaningful digital experiences.
-</p>
+I enjoy building mobile experiences, interactive websites, AI-powered tools and real-time visual experiments — with an emphasis on thoughtful UI, smooth motion and practical engineering.
 
+[![Portfolio](https://img.shields.io/badge/Explore-My%20Portfolio-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://1227akash.github.io/My-Portfolio/)
 ![Profile Views](https://komarev.com/ghpvc/?username=1227akash&label=Profile%20Views&color=blueviolet&style=flat-square)
-
-</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Akash Tiwari**, a passionate developer who loves transforming creative ideas into real-world applications.
-
-- 📱 Building Android and cross-platform applications
-- 🌐 Exploring modern web development
-- 🎨 Passionate about clean UI/UX and creative designs
-- 🚀 Always learning and experimenting with new technologies
-- 💡 Turning ideas into functional digital products
-- 🎯 Focused on creating smooth and user-friendly experiences
+- 📱 Native Android and cross-platform mobile development
+- 🌐 Interactive web apps, responsive UI and full-stack development
+- 🤖 AI-assisted development, intelligent NPCs and agent workflows
+- 🎨 Creative coding, procedural graphics, animation and immersive interfaces
+- 🛠️ Exploring open-source projects, contributing and adapting tools
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Repositories
 
-<div align="center">
+| Repository | What it does |
+|---|---|
+| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Interactive cinematic portfolio with a page-turn diary, books, music and contact experience. |
+| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Vintage Android writing app with Kotlin, Jetpack Compose, Hindi/English support and local archives. |
+| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Android cinema and hi-res audio player with mpv, FFmpeg and a privacy-focused interface. |
+| [Echo-Music](https://github.com/1227akash/Echo-Music) | Native Android music client with synced lyrics, lossless audio support and Liquid Glass UI. |
+| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Android AI coding workspace with coding agents, a Linux terminal, editor and browser. |
+| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Event booking and catering platform with 3D motion, enquiry forms and an admin dashboard. |
+| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel art, WebGL 2.0 and GLSL shaders. |
+| [paperwall](https://github.com/1227akash/paperwall) | Offline browser-based design editor with templates and document/image export. |
 
-### Languages & Technologies
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-
-</div>
+**Hackathon project:** [Hack-City](https://github.com/1227akash/Hack-City) — 3D AI NPC simulation with Gemini, memory, voice interaction and live world state. (team project, forked repository).
 
 ---
 
-## 🚀 What I'm Building
+## 🛠️ Technologies in My Repositories
 
-I enjoy working on projects that combine technology,
-creativity, and practical problem-solving.
+### Mobile
 
-### 📱 Mobile Applications
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+### Web, AI & Graphics
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+### Systems, Data & Tools
+
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+---
+
+## 🌱 Public Forks & Open-Source Explorations
+
+These repositories are forks; credit belongs to their respective upstream creators.
+
+| Repository | Focus | Upstream |
+|---|---|---|
+| [LastWave-iOS](https://github.com/1227akash/LastWave-iOS) | Flutter-based iPhone/iPad music client port (work in progress). | [Clash-Projects/LastWave-iOS](https://github.com/Clash-Projects/LastWave-iOS) |
+| [constructcraft](https://github.com/1227akash/constructcraft) | Rust-based open-source building information modeling (BIM) software. | [francisreboucas/constructcraft](https://github.com/francisreboucas/constructcraft) |
+| [Gravitas](https://github.com/1227akash/Gravitas) | Reliability and verification tools for AI coding agents. | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) |
+| [agent-os](https://github.com/1227akash/agent-os) | Agent workflows, skills, memory and development tooling. | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| [awesome-opus5-5-videos](https://github.com/1227akash/awesome-opus5-5-videos) | Curated AI-generated animation videos and their prompts. | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) |
+| [free-for-dev](https://github.com/1227akash/free-for-dev) | Curated free-tier developer and infrastructure services. | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) |
+| [freefield](https://github.com/1227akash/freefield) | ComfyUI-based open-source image, video, audio and VFX workflows. | [neuregex/freefield](https://github.com/neuregex/freefield) |
+| [Hack-City](https://github.com/1227akash/Hack-City) | Hackathon 3D AI NPC simulation with Gemini, memory, voice interaction and live world state. | [Krishna1998/Hack-City](https://github.com/Krishna1998/Hack-City) |
+| [reanimate_website](https://github.com/1227akash/reanimate_website) | Animation analysis and verification tooling for coding agents. | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) |
+
+---
+
+## 📊 Repository Overview
+
+**19 public project repositories** (14 December 2026) — 10 non-fork repositories and 9 forks, excluding this profile README repository. [Browse all public repositories](https://github.com/1227akash?tab=repositories).
+
+The automated inventory below excludes forks and the profile repository. Language percentages reflect the latest successful automated refresh, rather than an individually authored-code breakdown.
+
+<details open>
+<summary><b>Public non-fork repositories and language statistics</b></summary>
+
+<!-- AUTO-UPDATE:START -->
+## 🚀 My Public Projects
+
+Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| 💎 **antigem-standalone** | An AI coding workspace for Android: full Linux environment, code editor, and agents. |
-| 🎬 **Horizon-Player** | Cinema & Hi-Res Audio Media Player for Android • Liquid Glass OLED • 100% Private. |
-| 🎧 **Echo-Music** | A music application project with a focus on user experience. |
+| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Interactive cinematic portfolio with a page-turn diary, books, music and contact experience. |
+| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Vintage Android writing app with Kotlin, Jetpack Compose, Hindi/English support and local archives. |
+| [paperwall](https://github.com/1227akash/paperwall) | Offline browser-based design editor with templates and document/image export. |
+| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Event booking and catering platform with 3D motion, enquiry forms and an admin dashboard. |
+| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel art, WebGL 2.0 and GLSL shaders. |
+| [Concat](https://github.com/1227akash/Concat) | Cross-platform open-source video editor; adapted from [jub0t/Concat](https://github.com/jub0t/Concat). |
+| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Android AI coding workspace with coding agents, a Linux terminal, editor and browser. |
+| [Echo-Music](https://github.com/1227akash/Echo-Music) | Native Android music client with synced lyrics, lossless audio support and Liquid Glass UI. |
+| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Android cinema and hi-res audio player with mpv, FFmpeg and a privacy-focused interface. |
+| [Craft-Anything](https://github.com/1227akash/Craft-Anything) | Rust-based AI-assisted creative development toolkit from the ArtCraft ecosystem. |
 
-### 🌐 Web Development
+## 🛠️ Languages Used Across My Public Repositories
 
-#### 🏡 Dream House
+- **Kotlin** — 50.1%
+- **Rust** — 36.6%
+- **JavaScript** — 4.4%
+- **Slint** — 2.5%
+- **Go** — 1.6%
+- **TypeScript** — 1.0%
+- **Python** — 0.6%
+- **GLSL** — 0.6%
+- **Inno Setup** — 0.4%
+- **C++** — 0.4%
+- **Shell** — 0.4%
+- **HTML** — 0.4%
+- **WGSL** — 0.3%
+- **Java** — 0.3%
+- **CSS** — 0.2%
+- **PowerShell** — 0.1%
+- **PLpgSQL** — 0.0%
+- **C** — 0.0%
+- **Swift** — 0.0%
+- **Nix** — 0.0%
+- **CMake** — 0.0%
+- **Handlebars** — 0.0%
 
-**Dream House** is a private web development project.
+📦 **Total Public Projects:** 10
 
-A modern website project focused on creating a clean,
-professional, and user-friendly digital experience.
+<!-- AUTO-UPDATE:END -->
 
-> 🔒 Private Project — Source code is not publicly available.
+</details>
 
 ---
 
@@ -141,53 +213,3 @@ professional, and user-friendly digital experience.
 ⭐ Thanks for visiting my GitHub profile!
 
 </div>
-
-
----
-
-<!-- AUTO-UPDATE:START -->
-## 🚀 My Public Projects
-
-Automatically updated from my GitHub repositories.
-
-| Project | Description |
-|---------|-------------|
-| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Akash Tiwari's cinematic portfolio with diary, music, books and contact section. |
-| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Explore this project on GitHub. |
-| [paperwall](https://github.com/1227akash/paperwall) | Free, offline, open-source design tool with Apple Liquid Glass UI & Android APK. |
-| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Explore this project on GitHub. |
-| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel-art, WebGL 2.0, and GLSL shader animations collection |
-| [Concat](https://github.com/1227akash/Concat) | Explore this project on GitHub. |
-| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Explore this project on GitHub. |
-| [Echo-Music](https://github.com/1227akash/Echo-Music) | Explore this project on GitHub. |
-| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Cinema & Hi-Res Audio Media Player for Android • Liquid Glass OLED • 100% Private |
-| [Craft-Anything](https://github.com/1227akash/Craft-Anything) | An open-source creative development toolkit. |
-
-## 🛠️ Languages Used Across My Public Repositories
-
-- **Kotlin** — 50.1%
-- **Rust** — 36.6%
-- **JavaScript** — 4.4%
-- **Slint** — 2.5%
-- **Go** — 1.6%
-- **TypeScript** — 1.0%
-- **Python** — 0.6%
-- **GLSL** — 0.6%
-- **Inno Setup** — 0.4%
-- **C++** — 0.4%
-- **Shell** — 0.4%
-- **HTML** — 0.4%
-- **WGSL** — 0.3%
-- **Java** — 0.3%
-- **CSS** — 0.2%
-- **PowerShell** — 0.1%
-- **PLpgSQL** — 0.0%
-- **C** — 0.0%
-- **Swift** — 0.0%
-- **Nix** — 0.0%
-- **CMake** — 0.0%
-- **Handlebars** — 0.0%
-
-📦 **Total Public Projects:** 10
-
-<!-- AUTO-UPDATE:END -->
