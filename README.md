@@ -108,16 +108,16 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Interactive cinematic portfolio with a page-turn diary, books, music and contact experience. |
-| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Vintage Android writing app with Kotlin, Jetpack Compose, Hindi/English support and local archives. |
-| [paperwall](https://github.com/1227akash/paperwall) | Offline browser-based design editor with templates and document/image export. |
-| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Event booking and catering platform with 3D motion, enquiry forms and an admin dashboard. |
-| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel art, WebGL 2.0 and GLSL shaders. |
-| [Concat](https://github.com/1227akash/Concat) | Cross-platform open-source video editor; adapted from [jub0t/Concat](https://github.com/jub0t/Concat). |
-| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Android AI coding workspace with coding agents, a Linux terminal, editor and browser. |
-| [Echo-Music](https://github.com/1227akash/Echo-Music) | Native Android music client with synced lyrics, lossless audio support and Liquid Glass UI. |
-| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Android cinema and hi-res audio player with mpv, FFmpeg and a privacy-focused interface. |
-| [Craft-Anything](https://github.com/1227akash/Craft-Anything) | Rust-based AI-assisted creative development toolkit from the ArtCraft ecosystem. |
+| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Akash Tiwari's cinematic portfolio with diary, music, books and contact section. |
+| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Explore this project on GitHub. |
+| [paperwall](https://github.com/1227akash/paperwall) | Free, offline, open-source design tool with Apple Liquid Glass UI & Android APK. |
+| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Explore this project on GitHub. |
+| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel-art, WebGL 2.0, and GLSL shader animations collection |
+| [Concat](https://github.com/1227akash/Concat) | Explore this project on GitHub. |
+| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Explore this project on GitHub. |
+| [Echo-Music](https://github.com/1227akash/Echo-Music) | Explore this project on GitHub. |
+| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Cinema & Hi-Res Audio Media Player for Android • Liquid Glass OLED • 100% Private |
+| [Craft-Anything](https://github.com/1227akash/Craft-Anything) | An open-source creative development toolkit. |
 
 ## 🛠️ Languages Used Across My Public Repositories
 
@@ -129,10 +129,10 @@ Automatically updated from my GitHub repositories.
 - **TypeScript** — 1.0%
 - **Python** — 0.6%
 - **GLSL** — 0.6%
+- **HTML** — 0.4%
 - **Inno Setup** — 0.4%
 - **C++** — 0.4%
 - **Shell** — 0.4%
-- **HTML** — 0.4%
 - **WGSL** — 0.3%
 - **Java** — 0.3%
 - **CSS** — 0.2%
