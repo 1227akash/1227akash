@@ -108,6 +108,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [My-trip-album](https://github.com/1227akash/My-trip-album) | Explore this project on GitHub. |
 | [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Akash Tiwari's cinematic portfolio with diary, music, books and contact section. |
 | [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Explore this project on GitHub. |
 | [paperwall](https://github.com/1227akash/paperwall) | Free, offline, open-source design tool with Apple Liquid Glass UI & Android APK. |
@@ -121,7 +122,7 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 50.1%
+- **Kotlin** — 50.0%
 - **Rust** — 36.6%
 - **JavaScript** — 4.4%
 - **Slint** — 2.5%
@@ -129,7 +130,7 @@ Automatically updated from my GitHub repositories.
 - **TypeScript** — 1.0%
 - **Python** — 0.6%
 - **GLSL** — 0.6%
-- **HTML** — 0.4%
+- **HTML** — 0.5%
 - **Inno Setup** — 0.4%
 - **C++** — 0.4%
 - **Shell** — 0.4%
@@ -144,7 +145,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 10
+📦 **Total Public Projects:** 11
 
 <!-- AUTO-UPDATE:END -->
 
