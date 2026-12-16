@@ -108,6 +108,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Akash-Portfolio](https://github.com/1227akash/Akash-Portfolio) | Explore this project on GitHub. |
 | [My-trip-album](https://github.com/1227akash/My-trip-album) | Explore this project on GitHub. |
 | [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Akash Tiwari's cinematic portfolio with diary, music, books and contact section. |
 | [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Explore this project on GitHub. |
@@ -122,20 +123,20 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 50.0%
-- **Rust** — 36.6%
-- **JavaScript** — 4.4%
-- **Slint** — 2.5%
-- **Go** — 1.6%
-- **TypeScript** — 1.0%
+- **Kotlin** — 44.3%
+- **Rust** — 32.4%
+- **HTML** — 11.8%
+- **JavaScript** — 3.9%
+- **Slint** — 2.2%
+- **Go** — 1.4%
+- **TypeScript** — 0.9%
 - **Python** — 0.6%
-- **GLSL** — 0.6%
-- **HTML** — 0.5%
+- **GLSL** — 0.5%
 - **Inno Setup** — 0.4%
 - **C++** — 0.4%
 - **Shell** — 0.4%
-- **WGSL** — 0.3%
-- **Java** — 0.3%
+- **WGSL** — 0.2%
+- **Java** — 0.2%
 - **CSS** — 0.2%
 - **PowerShell** — 0.1%
 - **PLpgSQL** — 0.0%
@@ -145,7 +146,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 11
+📦 **Total Public Projects:** 12
 
 <!-- AUTO-UPDATE:END -->
 
