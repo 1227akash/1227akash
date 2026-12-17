@@ -108,8 +108,8 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| [The-garden](https://github.com/1227akash/The-garden) | Explore this project on GitHub. |
 | [Akash-Portfolio](https://github.com/1227akash/Akash-Portfolio) | Explore this project on GitHub. |
+| [The-garden](https://github.com/1227akash/The-garden) | Explore this project on GitHub. |
 | [My-trip-album](https://github.com/1227akash/My-trip-album) | Explore this project on GitHub. |
 | [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Akash Tiwari's cinematic portfolio with diary, music, books and contact section. |
 | [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Explore this project on GitHub. |
@@ -125,8 +125,8 @@ Automatically updated from my GitHub repositories.
 ## 🛠️ Languages Used Across My Public Repositories
 
 - **Kotlin** — 44.2%
-- **Rust** — 32.4%
-- **HTML** — 11.8%
+- **Rust** — 32.3%
+- **HTML** — 11.9%
 - **JavaScript** — 4.1%
 - **Slint** — 2.2%
 - **Go** — 1.4%
