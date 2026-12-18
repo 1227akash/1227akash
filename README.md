@@ -108,6 +108,8 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Cluley-Mint-Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore this project on GitHub. |
+| [Drako-Flame-Portfolio](https://github.com/1227akash/Drako-Flame-Portfolio) | Explore this project on GitHub. |
 | [Akash-Portfolio](https://github.com/1227akash/Akash-Portfolio) | Explore this project on GitHub. |
 | [The-garden](https://github.com/1227akash/The-garden) | Explore this project on GitHub. |
 | [My-trip-album](https://github.com/1227akash/My-trip-album) | Explore this project on GitHub. |
@@ -124,9 +126,9 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 44.2%
-- **Rust** — 32.3%
-- **HTML** — 11.9%
+- **Kotlin** — 44.0%
+- **Rust** — 32.2%
+- **HTML** — 12.3%
 - **JavaScript** — 4.1%
 - **Slint** — 2.2%
 - **Go** — 1.4%
@@ -147,7 +149,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 13
+📦 **Total Public Projects:** 15
 
 <!-- AUTO-UPDATE:END -->
 
