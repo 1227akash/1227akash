@@ -55,7 +55,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through a 48-floor alpine tower from the lobby to the rooftop pool. |
+| [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through 48 floors of an alpine residence • Made by Akash |
 | [Cluley-Mint-Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore this project on GitHub. |
 | [Drako-Flame-Portfolio](https://github.com/1227akash/Drako-Flame-Portfolio) | Explore this project on GitHub. |
 | [Akash-Portfolio](https://github.com/1227akash/Akash-Portfolio) | Explore this project on GitHub. |
@@ -74,18 +74,18 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 44.0%
-- **Rust** — 32.2%
-- **HTML** — 12.3%
-- **JavaScript** — 4.1%
+- **Kotlin** — 42.8%
+- **Rust** — 31.3%
+- **HTML** — 14.7%
+- **JavaScript** — 4.0%
 - **Slint** — 2.2%
-- **Go** — 1.4%
+- **Go** — 1.3%
 - **TypeScript** — 0.9%
-- **Python** — 0.6%
+- **Python** — 0.5%
 - **GLSL** — 0.5%
 - **Inno Setup** — 0.4%
 - **C++** — 0.4%
-- **Shell** — 0.4%
+- **Shell** — 0.3%
 - **WGSL** — 0.2%
 - **Java** — 0.2%
 - **CSS** — 0.2%
