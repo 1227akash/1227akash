@@ -1,46 +1,54 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/1227akash/1227akash/main/BANNER.png" alt="Akash Tiwari Banner" width="100%" />
-</div>
+<a href="https://1227akash.github.io/Akash-Portfolio/"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/BANNER.png" alt="Akash Tiwari — Open my portfolio" width="100%"></a>
 
-# Hey, I'm Akash Tiwari 👋
+# Hi, I’m Akash Tiwari 👋
 
-### App Developer · Web Developer · Creative Builder
+I build Android apps and interactive websites. I like making familiar actions feel physical, from pressing a typewriter key to scrolling up the side of a skyscraper.
 
-I enjoy building mobile experiences, interactive websites, AI-powered tools and real-time visual experiments — with an emphasis on thoughtful UI, smooth motion and practical engineering.
+**[Visit my portfolio](https://1227akash.github.io/Akash-Portfolio/)**　·　[Website gallery](https://1227akash.github.io/Akash-Portfolio/websites.html)　·　[LinkedIn](https://www.linkedin.com/in/akash-tiwari-bb712611a)　·　[Instagram](https://www.instagram.com/__akashtiwari___)
 
-[![Portfolio](https://img.shields.io/badge/Explore-My%20Portfolio-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://1227akash.github.io/My-Portfolio/)
-![Profile Views](https://komarev.com/ghpvc/?username=1227akash&label=Profile%20Views&color=blueviolet&style=flat-square)
+## Featured · Halden Peaks
 
----
+<a href="https://1227akash.github.io/Akash-Portfolio/embedded/halden-peaks.html"><img align="right" width="116" src="https://raw.githubusercontent.com/1227akash/Akash-Portfolio/main/halden-cover.webp" alt="Halden Peaks tower at dusk"></a>
 
-## 👨‍💻 About Me
+**[Take the 48-floor tour ↗](https://1227akash.github.io/Akash-Portfolio/embedded/halden-peaks.html)**
 
-- 📱 Native Android and cross-platform mobile development
-- 🌐 Interactive web apps, responsive UI and full-stack development
-- 🤖 AI-assisted development, intelligent NPCs and agent workflows
-- 🎨 Creative coding, procedural graphics, animation and immersive interfaces
-- 🛠️ Exploring open-source projects, contributing and adapting tools
+Start among the pines at dusk. Scroll through the lobby, pause at level 32, then climb past the penthouse to the rooftop pool. Scroll back to retrace the ride.
 
----
+The camera and floor counter follow the same timeline. I used Canvas and JavaScript to give the glass, balconies and mountains different depths as you move.
 
-## 🚀 Featured Repositories
+[View the source](https://github.com/1227akash/Halden-Peaks)
 
-| Repository | What it does |
-|---|---|
-| [My-Portfolio](https://github.com/1227akash/My-Portfolio) | Interactive cinematic portfolio with a page-turn diary, books, music and contact experience. |
-| [Typewriter-for-Android](https://github.com/1227akash/Typewriter-for-Android) | Vintage Android writing app with Kotlin, Jetpack Compose, Hindi/English support and local archives. |
-| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Android cinema and hi-res audio player with mpv, FFmpeg and a privacy-focused interface. |
-| [Echo-Music](https://github.com/1227akash/Echo-Music) | Native Android music client with synced lyrics, lossless audio support and Liquid Glass UI. |
-| [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Android AI coding workspace with coding agents, a Linux terminal, editor and browser. |
-| [the-liquid-department](https://github.com/1227akash/the-liquid-department) | Event booking and catering platform with 3D motion, enquiry forms and an admin dashboard. |
-| [pixel-and-shader-animations](https://github.com/1227akash/pixel-and-shader-animations) | Real-time procedural pixel art, WebGL 2.0 and GLSL shaders. |
-| [paperwall](https://github.com/1227akash/paperwall) | Offline browser-based design editor with templates and document/image export. |
+<br clear="right">
 
-**Hackathon project:** [Hack-City](https://github.com/1227akash/Hack-City) — 3D AI NPC simulation with Gemini, memory, voice interaction and live world state. (team project, forked repository).
+## Selected projects
 
----
+| Android | What you can do |
+| --- | --- |
+| [Typewriter](https://github.com/1227akash/Typewriter-for-Android) | Write in Hindi or English on a vintage typewriter and keep a local archive. |
+| [Horizon Player](https://github.com/1227akash/Horizon-Player) | Watch films and play high-resolution audio with mpv and FFmpeg. |
+| [Echo Music](https://github.com/1227akash/Echo-Music) | Follow synced lyrics while listening to lossless audio. |
 
-## 🛠️ Technologies in My Repositories
+| Interactive web | What to try |
+| --- | --- |
+| [My Trip Album](https://github.com/1227akash/My-trip-album) | Move through a mountain landscape and swipe between travel stories. |
+| [Cluley Mint Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore five flavours through a product showcase. |
+| [Drako Flame](https://github.com/1227akash/Drako-Flame-Portfolio) | Meet the interactive dragon in a 3D creator portfolio. |
+| [My Portfolio](https://github.com/1227akash/My-Portfolio) | Turn the pages of a personal diary with books and music. |
+| [Paperwall](https://github.com/1227akash/paperwall) | Design offline in the browser and export images or documents. |
+
+### Graphics and AI
+
+- [Pixel and Shader Animations](https://github.com/1227akash/pixel-and-shader-animations) — Procedural pixel art and real-time experiments in WebGL 2 and GLSL.
+- [Hack City](https://github.com/1227akash/Hack-City) — A team hackathon project exploring how characters use memory and voice in a shared 3D world. [Original repository](https://github.com/Krishna1998/Hack-City).
+
+## Tools I use
+
+**Android**　Kotlin · Jetpack Compose · Android Studio  
+**Web**　JavaScript · TypeScript · React · Next.js · Node.js  
+**Motion and graphics**　Canvas · Three.js · WebGL · GLSL
+
+<details>
+<summary><b>More languages, frameworks and tools</b></summary>
 
 ### Mobile
 
@@ -72,34 +80,16 @@ I enjoy building mobile experiences, interactive websites, AI-powered tools and 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
----
+</details>
 
-## 🌱 Public Forks & Open-Source Explorations
+## Repositories
 
-These repositories are forks; credit belongs to their respective upstream creators.
+[Browse my GitHub repositories ↗](https://github.com/1227akash?tab=repositories)
 
-| Repository | Focus | Upstream |
-|---|---|---|
-| [LastWave-iOS](https://github.com/1227akash/LastWave-iOS) | Flutter-based iPhone/iPad music client port (work in progress). | [Clash-Projects/LastWave-iOS](https://github.com/Clash-Projects/LastWave-iOS) |
-| [constructcraft](https://github.com/1227akash/constructcraft) | Rust-based open-source building information modeling (BIM) software. | [francisreboucas/constructcraft](https://github.com/francisreboucas/constructcraft) |
-| [Gravitas](https://github.com/1227akash/Gravitas) | Reliability and verification tools for AI coding agents. | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) |
-| [agent-os](https://github.com/1227akash/agent-os) | Agent workflows, skills, memory and development tooling. | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
-| [awesome-opus5-5-videos](https://github.com/1227akash/awesome-opus5-5-videos) | Curated AI-generated animation videos and their prompts. | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) |
-| [free-for-dev](https://github.com/1227akash/free-for-dev) | Curated free-tier developer and infrastructure services. | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) |
-| [freefield](https://github.com/1227akash/freefield) | ComfyUI-based open-source image, video, audio and VFX workflows. | [neuregex/freefield](https://github.com/neuregex/freefield) |
-| [Hack-City](https://github.com/1227akash/Hack-City) | Hackathon 3D AI NPC simulation with Gemini, memory, voice interaction and live world state. | [Krishna1998/Hack-City](https://github.com/Krishna1998/Hack-City) |
-| [reanimate_website](https://github.com/1227akash/reanimate_website) | Animation analysis and verification tooling for coding agents. | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) |
+<details>
+<summary><b>Project index and language statistics</b></summary>
 
----
-
-## 📊 Repository Overview
-
-**19 public project repositories** (14 December 2026) — 10 non-fork repositories and 9 forks, excluding this profile README repository. [Browse all public repositories](https://github.com/1227akash?tab=repositories).
-
-The automated inventory below excludes forks and the profile repository. Language percentages reflect the latest successful automated refresh, rather than an individually authored-code breakdown.
-
-<details open>
-<summary><b>Public non-fork repositories and language statistics</b></summary>
+The automated index excludes forks and this profile. Language percentages come from the last automated refresh.
 
 <!-- AUTO-UPDATE:START -->
 ## 🚀 My Public Projects
@@ -108,6 +98,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through a 48-floor alpine tower from the lobby to the rooftop pool. |
 | [Cluley-Mint-Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore this project on GitHub. |
 | [Drako-Flame-Portfolio](https://github.com/1227akash/Drako-Flame-Portfolio) | Explore this project on GitHub. |
 | [Akash-Portfolio](https://github.com/1227akash/Akash-Portfolio) | Explore this project on GitHub. |
@@ -149,13 +140,33 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 15
+📦 **Total Public Projects:** 16
 
 <!-- AUTO-UPDATE:END -->
 
 </details>
 
----
+<details>
+<summary><b>Open-source projects I follow and fork</b></summary>
+
+These repositories are forks; credit belongs to their respective upstream creators.
+
+| Repository | Focus | Upstream |
+|---|---|---|
+| [LastWave-iOS](https://github.com/1227akash/LastWave-iOS) | Flutter-based iPhone/iPad music client port (work in progress). | [Clash-Projects/LastWave-iOS](https://github.com/Clash-Projects/LastWave-iOS) |
+| [constructcraft](https://github.com/1227akash/constructcraft) | Rust-based open-source building information modeling (BIM) software. | [francisreboucas/constructcraft](https://github.com/francisreboucas/constructcraft) |
+| [Gravitas](https://github.com/1227akash/Gravitas) | Reliability and verification tools for AI coding agents. | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) |
+| [agent-os](https://github.com/1227akash/agent-os) | Agent workflows, skills, memory and development tooling. | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| [awesome-opus5-5-videos](https://github.com/1227akash/awesome-opus5-5-videos) | Curated AI-generated animation videos and their prompts. | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) |
+| [free-for-dev](https://github.com/1227akash/free-for-dev) | Curated free-tier developer and infrastructure services. | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) |
+| [freefield](https://github.com/1227akash/freefield) | ComfyUI-based open-source image, video, audio and VFX workflows. | [neuregex/freefield](https://github.com/neuregex/freefield) |
+| [Hack-City](https://github.com/1227akash/Hack-City) | Hackathon 3D AI NPC simulation with Gemini, memory, voice interaction and live world state. | [Krishna1998/Hack-City](https://github.com/Krishna1998/Hack-City) |
+| [reanimate_website](https://github.com/1227akash/reanimate_website) | Animation analysis and verification tooling for coding agents. | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) |
+
+</details>
+
+<details>
+<summary><b>GitHub activity and statistics</b></summary>
 
 ## 📊 GitHub Analytics
 
@@ -187,34 +198,8 @@ Automatically updated from my GitHub repositories.
 
 </div>
 
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/akash-tiwari-bb712611a" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Akash%20Tiwari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://www.instagram.com/__akashtiwari___" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-__akashtiwari___-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-
-<a href="https://github.com/1227akash" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-1227akash-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
+</details>
 
 ---
 
-<div align="center">
-
-### 💻 Code. Create. Innovate.
-
-*Building ideas into reality, one line of code at a time.*
-
-⭐ Thanks for visiting my GitHub profile!
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=1227akash&label=Profile%20Views&color=blueviolet&style=flat-square)
