@@ -1,95 +1,52 @@
 <a href="https://1227akash.github.io/Akash-Portfolio/"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/BANNER.png" alt="Akash Tiwari — Open my portfolio" width="100%"></a>
 
-# Hi, I’m Akash Tiwari 👋
+<p align="center">
+  <a href="https://1227akash.github.io/Akash-Portfolio/"><strong>Portfolio ↗</strong></a>　·　<a href="https://1227akash.github.io/Akash-Portfolio/websites.html">Website gallery</a>　·　<a href="https://www.linkedin.com/in/akash-tiwari-bb712611a">LinkedIn</a>　·　<a href="https://www.instagram.com/__akashtiwari___/">Instagram</a>
+</p>
 
-I build Android apps and interactive websites. I like making familiar actions feel physical, from pressing a typewriter key to scrolling up the side of a skyscraper.
+## Android apps & interactive websites
 
-**[Visit my portfolio](https://1227akash.github.io/Akash-Portfolio/)**　·　[Website gallery](https://1227akash.github.io/Akash-Portfolio/websites.html)　·　[LinkedIn](https://www.linkedin.com/in/akash-tiwari-bb712611a)　·　[Instagram](https://www.instagram.com/__akashtiwari___)
+I’m Akash Tiwari. I like giving everyday gestures a little more character. In **Typewriter**, a tap feels like a mechanical keystroke. In **Halden Peaks**, a scroll takes you from a snowy driveway to a rooftop pool.
 
-## Featured · Halden Peaks
+<a href="https://1227akash.github.io/Akash-Portfolio/embedded/halden-peaks.html"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/showcase/halden.webp" width="100%" alt="Halden Peaks — Take the 48-floor alpine tower tour"></a>
 
-<a href="https://1227akash.github.io/Akash-Portfolio/embedded/halden-peaks.html"><img align="right" width="116" src="https://raw.githubusercontent.com/1227akash/Akash-Portfolio/main/halden-cover.webp" alt="Halden Peaks tower at dusk"></a>
+<p align="center">
+  <a href="https://github.com/1227akash/Typewriter-for-Android"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/showcase/typewriter.webp" width="49%" alt="Typewriter — Hindi and English writing app for Android"></a>
+  <a href="https://github.com/1227akash/My-trip-album"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/showcase/trip.webp" width="49%" alt="My Trip Album — Interactive travel journal"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1227akash/Drako-Flame-Portfolio"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/showcase/drako.webp" width="49%" alt="Drako Flame — Interactive 3D dragon portfolio"></a>
+  <a href="https://github.com/1227akash/Cluley-Mint-Tin"><img src="https://raw.githubusercontent.com/1227akash/1227akash/main/showcase/cluley.webp" width="49%" alt="Cluley — Five-flavour mint tin showcase"></a>
+</p>
 
-**[Take the 48-floor tour ↗](https://1227akash.github.io/Akash-Portfolio/embedded/halden-peaks.html)**
+<p align="center"><a href="https://github.com/1227akash/Halden-Peaks">Halden Peaks source</a>　·　<a href="https://github.com/1227akash/Akash-Portfolio">Portfolio source</a>　·　<a href="https://github.com/1227akash?tab=repositories">All repositories ↗</a></p>
 
-Start among the pines at dusk. Scroll through the lobby, pause at level 32, then climb past the penthouse to the rooftop pool. Scroll back to retrace the ride.
+## Behind the scenes
 
-The camera and floor counter follow the same timeline. I used Canvas and JavaScript to give the glass, balconies and mountains different depths as you move.
+**Motion and graphics**  
+I use Canvas, Three.js and WebGL to play with depth and light. In [Pixel and Shader Animations](https://github.com/1227akash/pixel-and-shader-animations), I explore how far a few lines of GLSL can take a pixel-art scene.
 
-[View the source](https://github.com/1227akash/Halden-Peaks)
+**Sound and playback**  
+[Horizon Player](https://github.com/1227akash/Horizon-Player) brings mpv and FFmpeg to Android. [Echo Music](https://github.com/1227akash/Echo-Music) pairs lossless playback with lyrics that follow the track.
 
-<br clear="right">
-
-## Selected projects
-
-| Android | What you can do |
-| --- | --- |
-| [Typewriter](https://github.com/1227akash/Typewriter-for-Android) | Write in Hindi or English on a vintage typewriter and keep a local archive. |
-| [Horizon Player](https://github.com/1227akash/Horizon-Player) | Watch films and play high-resolution audio with mpv and FFmpeg. |
-| [Echo Music](https://github.com/1227akash/Echo-Music) | Follow synced lyrics while listening to lossless audio. |
-
-| Interactive web | What to try |
-| --- | --- |
-| [My Trip Album](https://github.com/1227akash/My-trip-album) | Move through a mountain landscape and swipe between travel stories. |
-| [Cluley Mint Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore five flavours through a product showcase. |
-| [Drako Flame](https://github.com/1227akash/Drako-Flame-Portfolio) | Meet the interactive dragon in a 3D creator portfolio. |
-| [My Portfolio](https://github.com/1227akash/My-Portfolio) | Turn the pages of a personal diary with books and music. |
-| [Paperwall](https://github.com/1227akash/paperwall) | Design offline in the browser and export images or documents. |
-
-### Graphics and AI
-
-- [Pixel and Shader Animations](https://github.com/1227akash/pixel-and-shader-animations) — Procedural pixel art and real-time experiments in WebGL 2 and GLSL.
-- [Hack City](https://github.com/1227akash/Hack-City) — A team hackathon project exploring how characters use memory and voice in a shared 3D world. [Original repository](https://github.com/Krishna1998/Hack-City).
-
-## Tools I use
-
-**Android**　Kotlin · Jetpack Compose · Android Studio  
-**Web**　JavaScript · TypeScript · React · Next.js · Node.js  
-**Motion and graphics**　Canvas · Three.js · WebGL · GLSL
+**Creative tools**  
+[Paperwall](https://github.com/1227akash/paperwall) is a browser-based design editor that works offline. [Hack City](https://github.com/1227akash/Hack-City) is a team hackathon project about characters with voices and memories in a shared 3D world. [Original project](https://github.com/Krishna1998/Hack-City)
 
 <details>
-<summary><b>More languages, frameworks and tools</b></summary>
+<summary><strong>Toolbox</strong>　·　Mobile, web and graphics</summary>
 
-### Mobile
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-### Web, AI & Graphics
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-### Systems, Data & Tools
-
-![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+| Area | Tools |
+| --- | --- |
+| Mobile | Kotlin, Jetpack Compose, Android Studio, Dart, Flutter |
+| Web | JavaScript, TypeScript, React, Next.js, Node.js |
+| Graphics | Canvas, Three.js, WebGL, GLSL |
+| Systems and data | Rust, Go, C++, Supabase |
+| Development | Git, GitHub Actions, VS Code, Gemini |
 
 </details>
 
-## Repositories
-
-[Browse my GitHub repositories ↗](https://github.com/1227akash?tab=repositories)
-
 <details>
-<summary><b>Project index and language statistics</b></summary>
-
-The automated index excludes forks and this profile. Language percentages come from the last automated refresh.
+<summary><strong>Project archive</strong>　·　Repositories and language breakdown</summary>
 
 <!-- AUTO-UPDATE:START -->
 ## 🚀 My Public Projects
@@ -147,7 +104,7 @@ Automatically updated from my GitHub repositories.
 </details>
 
 <details>
-<summary><b>Open-source projects I follow and fork</b></summary>
+<summary><strong>Open source</strong>　·　Forks and original authors</summary>
 
 These repositories are forks; credit belongs to their respective upstream creators.
 
@@ -166,40 +123,18 @@ These repositories are forks; credit belongs to their respective upstream creato
 </details>
 
 <details>
-<summary><b>GitHub activity and statistics</b></summary>
+<summary><strong>Activity</strong>　·　Contributions and streak</summary>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=1227akash&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1227akash&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=1227akash&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1227akash&theme=tokyo-night&hide_border=true" />
-
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=1227akash&amp;theme=tokyo-night&amp;hide_border=true" alt="Akash’s GitHub contribution activity">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=1227akash&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics">
+  <img width="48%" src="https://streak-stats.demolab.com?user=1227akash&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=1227akash&amp;label=Profile%20views&amp;color=244782&amp;style=flat-square" alt="Profile views">
+</p>
 
 </details>
 
 ---
 
-![Profile views](https://komarev.com/ghpvc/?username=1227akash&label=Profile%20Views&color=blueviolet&style=flat-square)
+<p align="center"><em>Made by Akash Tiwari</em>　·　<a href="https://1227akash.github.io/Akash-Portfolio/">Visit my portfolio ↗</a></p>
