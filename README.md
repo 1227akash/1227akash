@@ -55,6 +55,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Amazon-Redesign-Concept](https://github.com/1227akash/Amazon-Redesign-Concept) | Independent shopping experience prototype by Akash. Unofficial demo with sample products and simulated checkout. |
 | [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through 48 floors of an alpine residence • Made by Akash |
 | [Cluley-Mint-Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore this project on GitHub. |
 | [Drako-Flame-Portfolio](https://github.com/1227akash/Drako-Flame-Portfolio) | Explore this project on GitHub. |
@@ -74,10 +75,10 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 42.8%
+- **Kotlin** — 42.7%
 - **Rust** — 31.3%
 - **HTML** — 14.7%
-- **JavaScript** — 4.0%
+- **JavaScript** — 4.1%
 - **Slint** — 2.2%
 - **Go** — 1.3%
 - **TypeScript** — 0.9%
@@ -97,7 +98,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 16
+📦 **Total Public Projects:** 17
 
 <!-- AUTO-UPDATE:END -->
 
