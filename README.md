@@ -55,6 +55,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
 | [Amazon-Redesign-Concept](https://github.com/1227akash/Amazon-Redesign-Concept) | Independent shopping experience prototype by Akash. Unofficial demo with sample products and simulated checkout. |
 | [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through 48 floors of an alpine residence • Made by Akash |
 | [Cluley-Mint-Tin](https://github.com/1227akash/Cluley-Mint-Tin) | Explore this project on GitHub. |
@@ -75,17 +76,17 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 42.7%
-- **Rust** — 31.3%
-- **HTML** — 14.7%
-- **JavaScript** — 4.1%
+- **Kotlin** — 42.6%
+- **Rust** — 31.1%
+- **HTML** — 15.0%
+- **JavaScript** — 4.0%
 - **Slint** — 2.2%
 - **Go** — 1.3%
 - **TypeScript** — 0.9%
 - **Python** — 0.5%
 - **GLSL** — 0.5%
 - **Inno Setup** — 0.4%
-- **C++** — 0.4%
+- **C++** — 0.3%
 - **Shell** — 0.3%
 - **WGSL** — 0.2%
 - **Java** — 0.2%
@@ -98,7 +99,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 17
+📦 **Total Public Projects:** 18
 
 <!-- AUTO-UPDATE:END -->
 
