@@ -55,6 +55,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Dot-The-Assistant](https://github.com/1227akash/Dot-The-Assistant) | Dot is a voice and screen assistant for Android 13+. Open apps, write messages and navigate by voice with Gemini Live. App and website made by Akash. |
 | [Sky-Tear](https://github.com/1227akash/Sky-Tear) | Interactive torn-paper sky for Halden CRM · WebGL and Canvas · Made by Akash |
 | [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
 | [Amazon-Redesign-Concept](https://github.com/1227akash/Amazon-Redesign-Concept) | Independent shopping experience prototype by Akash. Unofficial demo with sample products and simulated checkout. |
@@ -78,19 +79,19 @@ Automatically updated from my GitHub repositories.
 ## 🛠️ Languages Used Across My Public Repositories
 
 - **Kotlin** — 42.3%
-- **Rust** — 30.9%
-- **HTML** — 15.5%
+- **Rust** — 30.5%
+- **HTML** — 16.0%
 - **JavaScript** — 4.0%
 - **Slint** — 2.1%
 - **Go** — 1.3%
 - **TypeScript** — 0.9%
 - **Python** — 0.5%
 - **GLSL** — 0.5%
+- **Java** — 0.4%
 - **Inno Setup** — 0.4%
 - **C++** — 0.3%
 - **Shell** — 0.3%
 - **WGSL** — 0.2%
-- **Java** — 0.2%
 - **CSS** — 0.2%
 - **PowerShell** — 0.1%
 - **PLpgSQL** — 0.0%
@@ -100,7 +101,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 19
+📦 **Total Public Projects:** 20
 
 <!-- AUTO-UPDATE:END -->
 
