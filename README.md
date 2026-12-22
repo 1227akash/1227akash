@@ -55,6 +55,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Sky-Tear](https://github.com/1227akash/Sky-Tear) | Interactive torn-paper sky for Halden CRM · WebGL and Canvas · Made by Akash |
 | [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
 | [Amazon-Redesign-Concept](https://github.com/1227akash/Amazon-Redesign-Concept) | Independent shopping experience prototype by Akash. Unofficial demo with sample products and simulated checkout. |
 | [Halden-Peaks](https://github.com/1227akash/Halden-Peaks) | Scroll through 48 floors of an alpine residence • Made by Akash |
@@ -76,11 +77,11 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 42.6%
-- **Rust** — 31.1%
-- **HTML** — 15.0%
+- **Kotlin** — 42.3%
+- **Rust** — 30.9%
+- **HTML** — 15.5%
 - **JavaScript** — 4.0%
-- **Slint** — 2.2%
+- **Slint** — 2.1%
 - **Go** — 1.3%
 - **TypeScript** — 0.9%
 - **Python** — 0.5%
@@ -99,7 +100,7 @@ Automatically updated from my GitHub repositories.
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
 
-📦 **Total Public Projects:** 18
+📦 **Total Public Projects:** 19
 
 <!-- AUTO-UPDATE:END -->
 
