@@ -23,6 +23,9 @@ I’m Akash Tiwari. I like giving everyday gestures a little more character. In 
 
 ## Behind the scenes
 
+**Voice and AI**  
+[Dot](https://github.com/1227akash/Dot-The-Assistant) (`v2.6.0`) is my fast, privacy-first Android 13+ voice & screen assistant powered by Gemini Live — direct calling in Hindi, English & Hinglish, speakerphone & volume control, simple offline tools, BYOK chat and strict security. [Website ↗](https://1227akash.github.io/Dot-The-Assistant/) · [Latest APK](https://github.com/1227akash/Dot-The-Assistant/releases/latest)
+
 **Motion and graphics**  
 I use Canvas, Three.js and WebGL to play with depth and light. In [Pixel and Shader Animations](https://github.com/1227akash/pixel-and-shader-animations), I explore how far a few lines of GLSL can take a pixel-art scene.
 
@@ -55,7 +58,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| [Dot-The-Assistant](https://github.com/1227akash/Dot-The-Assistant) | Dot is a voice and screen assistant for Android 13+. Open apps, write messages and navigate by voice with Gemini Live. App and website made by Akash. |
+| [Dot-The-Assistant](https://github.com/1227akash/Dot-The-Assistant) | Dot v2.6.0 — Fast, privacy-first Android 13+ voice & screen assistant with Gemini Live, direct calling (Hindi/English/Hinglish), speakerphone & volume control, simple Dot Studio offline tools & BYOK chat. Founded by Akash Tiwari. |
 | [Sky-Tear](https://github.com/1227akash/Sky-Tear) | Interactive torn-paper sky for Halden CRM · WebGL and Canvas · Made by Akash |
 | [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
 | [Amazon-Redesign-Concept](https://github.com/1227akash/Amazon-Redesign-Concept) | Independent shopping experience prototype by Akash. Unofficial demo with sample products and simulated checkout. |
