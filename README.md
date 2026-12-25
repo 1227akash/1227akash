@@ -58,6 +58,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
+| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Horizon Player v1.5.9 — Cinema & Hi-Res Audio player for Android powered by mpv, FFmpeg, Oboe C++ & Jetpack Compose. Liquid Glass OLED UI, Vulkan HDR, 15-band PEQ, synced lyrics, ad-free YouTube hub, DLNA casting & zero telemetry. By Akash Tiwari. |
 | [Dot-The-Assistant](https://github.com/1227akash/Dot-The-Assistant) | Dot v2.6.0 — Fast, privacy-first Android 13+ voice & screen assistant with Gemini Live, direct calling (Hindi/English/Hinglish), speakerphone & volume control, simple Dot Studio offline tools & BYOK chat. Founded by Akash Tiwari. |
 | [Sky-Tear](https://github.com/1227akash/Sky-Tear) | Interactive torn-paper sky for Halden CRM · WebGL and Canvas · Made by Akash |
 | [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
@@ -76,23 +77,21 @@ Automatically updated from my GitHub repositories.
 | [Concat](https://github.com/1227akash/Concat) | Explore this project on GitHub. |
 | [antigem-standalone](https://github.com/1227akash/antigem-standalone) | Explore this project on GitHub. |
 | [Echo-Music](https://github.com/1227akash/Echo-Music) | Explore this project on GitHub. |
-| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Cinema & Hi-Res Audio Media Player for Android • Liquid Glass OLED • 100% Private |
 | [Craft-Anything](https://github.com/1227akash/Craft-Anything) | An open-source creative development toolkit. |
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 42.3%
-- **Rust** — 30.5%
-- **HTML** — 16.0%
-- **JavaScript** — 4.0%
+- **Kotlin** — 43.1%
+- **Rust** — 30.3%
+- **HTML** — 15.9%
+- **JavaScript** — 3.9%
 - **Slint** — 2.1%
 - **Go** — 1.3%
 - **TypeScript** — 0.9%
 - **Python** — 0.5%
-- **GLSL** — 0.5%
+- **C++** — 0.5%
 - **Java** — 0.4%
 - **Inno Setup** — 0.4%
-- **C++** — 0.3%
 - **Shell** — 0.3%
 - **WGSL** — 0.2%
 - **CSS** — 0.2%
