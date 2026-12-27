@@ -58,7 +58,7 @@ Automatically updated from my GitHub repositories.
 
 | Project | Description |
 |---------|-------------|
-| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Horizon Player v1.5.9 — Cinema & Hi-Res Audio player for Android powered by mpv, FFmpeg, Oboe C++ & Jetpack Compose. Liquid Glass OLED UI, Vulkan HDR, 15-band PEQ, synced lyrics, ad-free YouTube hub, DLNA casting & zero telemetry. By Akash Tiwari. |
+| [Horizon-Player](https://github.com/1227akash/Horizon-Player) | Horizon Player v1.6.0 — Cinema & Hi-Res Audio player for Android powered by mpv, FFmpeg, Oboe C++ & Jetpack Compose. Liquid Glass & Frosted Satin UI, uBlock browser, 32-part downloader, Vulkan HDR, 15-band PEQ, YouTube hub & zero telemetry. By Akash Tiwari. |
 | [Dot-The-Assistant](https://github.com/1227akash/Dot-The-Assistant) | Dot v2.6.0 — Fast, privacy-first Android 13+ voice & screen assistant with Gemini Live, direct calling (Hindi/English/Hinglish), speakerphone & volume control, simple Dot Studio offline tools & BYOK chat. Founded by Akash Tiwari. |
 | [Sky-Tear](https://github.com/1227akash/Sky-Tear) | Interactive torn-paper sky for Halden CRM · WebGL and Canvas · Made by Akash |
 | [noir-fudge-house](https://github.com/1227akash/noir-fudge-house) | Explore this project on GitHub. |
@@ -81,9 +81,9 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 43.1%
-- **Rust** — 30.3%
-- **HTML** — 15.9%
+- **Kotlin** — 43.6%
+- **Rust** — 30.0%
+- **HTML** — 15.7%
 - **JavaScript** — 3.9%
 - **Slint** — 2.1%
 - **Go** — 1.3%
@@ -91,7 +91,7 @@ Automatically updated from my GitHub repositories.
 - **Python** — 0.5%
 - **C++** — 0.5%
 - **Java** — 0.4%
-- **Inno Setup** — 0.4%
+- **Inno Setup** — 0.3%
 - **Shell** — 0.3%
 - **WGSL** — 0.2%
 - **CSS** — 0.2%
