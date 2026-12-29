@@ -102,6 +102,7 @@ Automatically updated from my GitHub repositories.
 - **Nix** — 0.0%
 - **CMake** — 0.0%
 - **Handlebars** — 0.0%
+- **Batchfile** — 0.0%
 
 📦 **Total Public Projects:** 20
 
