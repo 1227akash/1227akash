@@ -81,8 +81,8 @@ Automatically updated from my GitHub repositories.
 
 ## 🛠️ Languages Used Across My Public Repositories
 
-- **Kotlin** — 43.6%
-- **Rust** — 30.0%
+- **Kotlin** — 43.7%
+- **Rust** — 29.9%
 - **HTML** — 15.7%
 - **JavaScript** — 3.9%
 - **Slint** — 2.1%
